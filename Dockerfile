@@ -20,7 +20,7 @@ COPY view ./view
 RUN npm run assets:build
 
 # Pin both the Go patch release and the multi-platform image digest, the same way.
-FROM golang:1.27.2-alpine@sha256:f92b6ef800e499660581efdabdf25d9d817a9d124eaf900924f0504e7e27e12d AS build
+FROM golang:1.27.5-alpine@sha256:116c17d8c68fa18fe4d06e6701246279c4640780f2b45d91282fa33b3bc8e3b1 AS build
 
 WORKDIR /src
 COPY go.mod go.sum ./
