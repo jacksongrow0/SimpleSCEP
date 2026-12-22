@@ -5,7 +5,7 @@
 #
 # Pin both the Node patch release and the multi-platform image digest. Dependency
 # automation should update these together after the replacement image is tested.
-FROM node:26.12.0-alpine@sha256:6f08a523443ddedf52941874c203475b0ad503e859ad70cb26ab8be9a517dbd5 AS assets
+FROM node:26.15.1-alpine@sha256:5f34ae846dc28d3666d2929d94301a3cf79ca946c36f467525ee869dfb171e33 AS assets
 
 WORKDIR /src
 COPY package.json package-lock.json ./
